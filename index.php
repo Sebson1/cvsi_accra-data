@@ -1,3 +1,4 @@
+<?php include('./config.php'); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -128,40 +129,40 @@
         <p>Please enter the details for today's service. 
         For further assistance, you may contact: 0244143212 / 024688278. 
         </p>
-        <form id="service-form" onsubmit="handleSubmit(event);">
+        <form id="service-form" action="submit.php" method="POST" enctype="multipart/form-data">
             
             <!-- Dropdown for Branches -->
             <label for="branch-name">Name of Branch:</label>
             <select id="branch-name" name="branch_name" required>
                 <option value="">Select a Branch</option>
-                <option value="main">Betphillah Branch</option>
-                <option value="east">East Airport Branch</option>
-                <option value="west">Kasoa Chris Temple Branch</option>
-                <option value="kasoa">Kasoa Kumasa Branch</option>
-                <option value="south">Santa Maria Branch</option>
-                <option value="south">Ofankor Branch</option>
-                <option value="south">Gbawe Branch</option>
-                <option value="south">Ashoungman Estate Branch</option>
-                <option value="south">Birekuso Branch</option>
-                <option value="south">ACP Branch</option>
-                <option value="south">Kwabenya Branch</option>
-                <option value="south">Onyadzi Otew Branch</option>
-                <option value="south">Budumburam Branch</option>
-                <option value="south">Chinto Prayer City Complex Branch</option>
-                <option value="south">Spintex Branch</option>
-                <option value="south">24 Hills Santoe Branch</option>
-                <option value="south">New Legon Branch</option>
-                <option value="south">Dansoman Branch</option>
-                <option value="south">Nungua Branch</option>
-                <option value="south">Kumasi Branch</option>
-                <option value="south">Techiman Branch</option>
-                <option value="south">Tamale Branch</option>
-                <option value="south">Sunyani Branch</option>
-                <option value="south">Obuasi Branch</option>
-                <option value="south">USA Branch</option>
-                <option value="south">UK Branch</option>
-                <option value="south">Ho Branch</option>
-            </select>
+               <option value="Betphillah Branch">Betphillah Branch</option>
+<option value="East Airport Branch">East Airport Branch</option>
+<option value="Kasoa Chris Temple Branch">Kasoa Chris Temple Branch</option>
+<option value="Kasoa Kumasa Branch">Kasoa Kumasa Branch</option>
+<option value="Santa Maria Branch">Santa Maria Branch</option>
+<option value="Ofankor Branch">Ofankor Branch</option>
+<option value="Gbawe Branch">Gbawe Branch</option>
+<option value="Ashoungman Estate Branch">Ashoungman Estate Branch</option>
+<option value="Birekuso Branch">Birekuso Branch</option>
+<option value="ACP Branch">ACP Branch</option>
+<option value="Kwabenya Branch">Kwabenya Branch</option>
+<option value="Onyadzi Otew Branch">Onyadzi Otew Branch</option>
+<option value="Budumburam Branch">Budumburam Branch</option>
+<option value="Chinto Prayer City Complex Branch">Chinto Prayer City Complex Branch</option>
+<option value="Spintex Branch">Spintex Branch</option>
+<option value="24 Hills Santoe Branch">24 Hills Santoe Branch</option>
+<option value="New Legon Branch">New Legon Branch</option>
+<option value="Dansoman Branch">Dansoman Branch</option>
+<option value="Nungua Branch">Nungua Branch</option>
+<option value="Kumasi Branch">Kumasi Branch</option>
+<option value="Techiman Branch">Techiman Branch</option>
+<option value="Tamale Branch">Tamale Branch</option>
+<option value="Sunyani Branch">Sunyani Branch</option>
+<option value="Obuasi Branch">Obuasi Branch</option>
+<option value="USA Branch">USA Branch</option>
+<option value="UK Branch">UK Branch</option>
+<option value="Ho Branch">Ho Branch</option>
+ </select>
 
             <!-- Date of Service with a Calendar Picker -->
             <label for="date-of-service">Date of Service:</label>
