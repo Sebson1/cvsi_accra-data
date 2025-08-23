@@ -315,7 +315,7 @@ $jsonData = json_encode($reports);
             <!-- Total Offering Card -->
             <div class="card">
                 <h2 class="card-title">Total Offering</h2>
-                <div id="total-offering" class="card-value">$0</div>
+                <div id="total-offering" class="card-value">Ghc0</div>
                 <p style="text-align: right; font-size: 0.8rem; margin-top: 1rem;">(Excludes 'No Service' reports)</p>
             </div>
 
