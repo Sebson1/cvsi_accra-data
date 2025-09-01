@@ -189,6 +189,7 @@
                     <option value="USA Branch">USA Branch</option>
                     <option value="UK Branch">UK Branch</option>
                     <option value="Ho Branch">Ho Branch</option>
+                    <option value="Koforidua Branch">Koforidua Branch</option>
                 </select>
                 <div class="error-message" id="branch-name-error">Please select a branch.</div>
             </div>
