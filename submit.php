@@ -55,13 +55,15 @@ try {
     // Set location field
     $location = $reason ?: 'Service Held';
 
-    // Prepare SQL statement
-    $stmt = $conn->prepare("INSERT INTO members (branchName, `date`, TypeofService, AttendanceAdult, AttendanceChildren, TotalOfferings, Locations, CreatedAt) VALUES (?, ?, ?, ?, ?, ?, ?, NOW())");
+    // Prepare SQL statement - NOW INCLUDES ImagePath column
+    $stmt = $conn->prepare("INSERT INTO members (branchName, `date`, TypeofService, AttendanceAdult, AttendanceChildren, TotalOfferings, Locations, ImagePath, CreatedAt) VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW())");
     if (!$stmt) {
         throw new Exception('Failed to prepare SQL statement: ' . $conn->error);
     }
 
-    $stmt->bind_param("sssiisd", $branch_name, $date_of_service, $service_type, $adult_attendance, $children_attendance, $total_offering, $image_path);
+    // NOW we have 8 placeholders and 8 variables
+    // s = string, i = integer, d = double
+    $stmt->bind_param("sssiidss", $branch_name, $date_of_service, $service_type, $adult_attendance, $children_attendance, $total_offering, $location, $image_path);
 
     if ($stmt->execute()) {
         $response['success'] = true;
